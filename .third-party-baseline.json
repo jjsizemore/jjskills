@@ -8,7 +8,7 @@
     "JuliusBrussee/caveman": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "b89752f6bca5a26bfde8b019813554241800ca99"
+      "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
     },
     "anthropics/skills": {
       "files": {},
@@ -22,7 +22,7 @@
         "i-have-adhd/agents/openai.yaml": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f"
       },
       "pinnedRevision": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
-      "upstreamRevision": "1ecea1993b7fce257ffbd686c070948b5e07eda6"
+      "upstreamRevision": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825"
     },
     "cloudflare/skills": {
       "files": {
@@ -259,7 +259,7 @@
     "mattpocock/skills": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "abeeaf95660ba9e8b7c753eb38f441ca707a8823"
+      "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
     },
     "obra/superpowers": {
       "files": {
@@ -318,6 +318,6 @@
       "upstreamRevision": "8c24a699677cd81f2aac6f4e261a43e50f370d60"
     }
   },
-  "updatedAt": "2026-11-23T09:17:42.736Z",
+  "updatedAt": "2026-11-30T09:17:29.039Z",
   "version": 2
 }
