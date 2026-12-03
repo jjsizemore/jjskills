@@ -26,6 +26,11 @@ Reuse consolidated source/ownership/dirty-state/gate preflight until a specific 
 Freeze sufficient baseline and postchecks before editing; setup failure is not RED proof.
 Expand checks only for concrete risk or failed criteria.
 
+Standing scope for guidance refactors: **this repo's file only**.
+Only the owning repo's coordinator may edit shared guidance, and only via pull request.
+`dotfiles` owns the machine `AGENTS.md`; `jjskills` owns this contract.
+Other coordinators propose changes to the owner; they never edit the file in place.
+
 ### Plan-first rule (canonical)
 
 Execute directly when facts and authority are sufficient. Require a written plan and review-to-consensus only for multi-step or risky work: multi-surface, cross-boundary, release-sensitive, a concrete review trigger present, or genuine unknowns a plan must resolve.
