@@ -91,7 +91,19 @@ After a failed boundary, lost transport or stalled owner, and before reporting `
 
 ## Delivery coordination
 
-When delegating, observing external work, handling stalls or handoffs, pausing for human input, or resuming an automatic goal: read [coordination.md](autonomous-completion-contract/coordination.md).
+On a later automatic goal continuation with that same retained gate and no
+decisive change or independent eligible work, return the retained blocker without
+any tool calls unless a mandatory native lifecycle transition is now due. Perform
+only that required transition and stop. Otherwise, do not reread disposition,
+look up the goal, rediscover connections or recheck unchanged proof. Codex
+suppresses the next automatic continuation after a no-tool turn, leaving persisted
+goal status unchanged. Preserve native terminal-state thresholds and do not
+manufacture calls or turns to reach them, or pause a goal without explicit user
+direction. Bare resumption or elapsed time is no clearance.
+Resume the same owner and, when useful, the same heartbeat after decisive clearance.
+[Native goal continuation behavior](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
+
+When delegating, observing external work, handling stalls or handoffs, or pausing for human input: read [coordination.md](autonomous-completion-contract/coordination.md).
 
 Report four short fields: **next action**, **delivered**, **remaining**, **blocker/owner**.
 Separate source/merge, installed artifact and actual runtime boundaries. Link detailed
