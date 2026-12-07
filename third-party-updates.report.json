@@ -51,128 +51,128 @@
       "retry": false,
       "skills": {
         "cavecrew": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-commit": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-compress": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-discover": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-evidence-review": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-explore": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-help": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-learn": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-manage": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-optimize": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-review": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-setup": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "caveman-stats": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "investigate-first": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "lean-build": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "migration": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "safe-refactor": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "surgical-patch": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         },
         "verify-and-stop": {
-          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is 41d4d9afb04a (moved from b89752f6bca5); pin required before automation can merge",
-          "movedFrom": "b89752f6bca5a26bfde8b019813554241800ca99",
+          "detail": "no reviewed pin for JuliusBrussee/caveman; upstream is c1b12c1771c2 (moved from 41d4d9afb04a); pin required before automation can merge",
+          "movedFrom": "41d4d9afb04a62a4ced3285326998b44895493b1",
           "status": "unpinned",
-          "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+          "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+      "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
     },
     "anthropics/skills": {
       "error": null,
@@ -185,7 +185,7 @@
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+      "upstreamRevision": "c82f95bc9d46711013adb11f692bcd915f559ce0"
     },
     "ayghri/i-have-adhd": {
       "error": null,
@@ -201,9 +201,10 @@
               "status": "up-to-date"
             },
             "i-have-adhd/agents/gemini.toml": {
-              "detail": "local and upstream bytes match",
-              "sha": "5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62",
-              "status": "up-to-date"
+              "detail": "i-have-adhd/agents/gemini.toml <- skills/i-have-adhd/agents/gemini.toml @ cac5dd3efd9e",
+              "sha": "e1a26c1b9f5772f8321f914407a0b1dfee47c20aa32fbb8c76e7b1d72a05f449",
+              "status": "updated",
+              "upstreamPath": "skills/i-have-adhd/agents/gemini.toml"
             },
             "i-have-adhd/agents/openai.yaml": {
               "detail": "local and upstream bytes match",
@@ -212,12 +213,12 @@
             }
           },
           "sha": "88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3",
-          "status": "up-to-date",
-          "upstreamRevision": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825"
+          "status": "updated",
+          "upstreamRevision": "cac5dd3efd9edbc241056c5059e0d7cf6da89311"
         }
       },
-      "status": "up-to-date",
-      "upstreamRevision": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825"
+      "status": "updated",
+      "upstreamRevision": "cac5dd3efd9edbc241056c5059e0d7cf6da89311"
     },
     "cloudflare/skills": {
       "error": null,
@@ -335,7 +336,7 @@
           },
           "sha": "9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "basin": {
           "detail": "17 tracked/upstream files checked",
@@ -428,15 +429,16 @@
           },
           "sha": "5f62ae9b86544c352db2829e1f28009b1e97e9549e10bb3081a09a08d060ef1e",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "cf-cli": {
           "detail": "2 tracked/upstream files checked",
           "files": {
             "cf-cli/SKILL.md": {
-              "detail": "local and upstream bytes match",
-              "sha": "868b100095aefbaa83d8f08892044e2a6f2428760bdc12490517aab98c289bce",
-              "status": "up-to-date"
+              "detail": "cf-cli/SKILL.md <- skills/cf-cli/SKILL.md @ 47dfc2ce969b",
+              "sha": "1e408a78178af10be3b034e88e099f987b9d2f91d71bcde4640ed757d46a6e2a",
+              "status": "updated",
+              "upstreamPath": "skills/cf-cli/SKILL.md"
             },
             "cf-cli/references/skill-feedback.md": {
               "detail": "local and upstream bytes match",
@@ -444,9 +446,9 @@
               "status": "up-to-date"
             }
           },
-          "sha": "868b100095aefbaa83d8f08892044e2a6f2428760bdc12490517aab98c289bce",
-          "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "sha": "1e408a78178af10be3b034e88e099f987b9d2f91d71bcde4640ed757d46a6e2a",
+          "status": "updated",
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "cloudflare": {
           "detail": "321 tracked/upstream files checked",
@@ -456,7 +458,7 @@
               "detail": "SKILL.md changed locally and upstream; manual merge required",
               "localSha": "89bcccbb0b6dc77bec5e348f54a5ed8f1943d6ce56c33231a71fd2cd6bb05714",
               "status": "conflict",
-              "upstreamSha": "42635e09c9bfae76366ba72d7876b441fee48c67f4915ec7356c721ecb759322"
+              "upstreamSha": "0a1b70b501f5155d40958d27ac114f2dd8f43a111aee2e2f2372b85dae3b1061"
             },
             "cloudflare/references/agents-sdk/README.md": {
               "detail": "references/agents-sdk/README.md has no upstream counterpart; preserved",
@@ -1740,7 +1742,7 @@
             }
           },
           "status": "conflict",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "cloudflare-email-service": {
           "detail": "7 tracked/upstream files checked",
@@ -1783,7 +1785,7 @@
           },
           "sha": "3f0448eb0f9f98e1762cb5e9bedb60531587ba003d8809b3e082f6dd82cb5912",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "cloudflare-one": {
           "detail": "2 tracked/upstream files checked",
@@ -1801,7 +1803,7 @@
           },
           "sha": "5e9b81bfe4ebd1737346123679eaca0004b9d3ab9a0239729103b442e0f89614",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "cloudflare-one-migrations": {
           "detail": "2 tracked/upstream files checked",
@@ -1819,7 +1821,7 @@
           },
           "sha": "3ecfe6dba6056996af6ba0b7b7f7d180640bea1fd7a5b3187623494ce1297868",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "durable-objects": {
           "detail": "5 tracked/upstream files checked",
@@ -1852,7 +1854,7 @@
           },
           "sha": "ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "gateway-workers": {
           "detail": "2 tracked/upstream files checked",
@@ -1870,7 +1872,7 @@
           },
           "sha": "63f3d183f531ceba625b33761b993264c29c3fc00dbd982e2180767d1e9fb768",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "k2": {
           "detail": "2 tracked/upstream files checked",
@@ -1888,7 +1890,7 @@
           },
           "sha": "94c199923bd4d3eb836dbdd360a37d254b2249ed9f1cb3e20421ed2d34996587",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "nextjs-on-cloudflare": {
           "detail": "2 tracked/upstream files checked",
@@ -1906,7 +1908,7 @@
           },
           "sha": "2e7d42b5a42a871a9ac3f1f638ac4d44e612650544058480164bd4994251a7dd",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "sandbox-migrate-to-next": {
           "detail": "2 tracked/upstream files checked",
@@ -1922,7 +1924,7 @@
             }
           },
           "status": "locally-modified",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "sandbox-next": {
           "detail": "4 tracked/upstream files checked",
@@ -1946,12 +1948,12 @@
             }
           },
           "status": "locally-modified",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "sandbox-sdk": {
-          "detail": "no upstream skill matches skills/sandbox-sdk/SKILL.md in cloudflare/skills@ff191de7d903; skill may have moved or been removed; local files preserved",
+          "detail": "no upstream skill matches skills/sandbox-sdk/SKILL.md in cloudflare/skills@47dfc2ce969b; skill may have moved or been removed; local files preserved",
           "status": "upstream-path-not-found",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "sandbox-stable": {
           "detail": "2 tracked/upstream files checked",
@@ -1967,7 +1969,7 @@
             }
           },
           "status": "locally-modified",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "turnstile-spin": {
           "detail": "16 tracked/upstream files checked",
@@ -2046,7 +2048,7 @@
             }
           },
           "status": "locally-modified",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "web-perf": {
           "detail": "2 tracked/upstream files checked",
@@ -2064,7 +2066,7 @@
           },
           "sha": "0160c9e7f1b73eb80347efd899a6082219d43bb9de30424667c8017628a48469",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "workers-best-practices": {
           "detail": "5 tracked/upstream files checked",
@@ -2096,7 +2098,7 @@
           },
           "sha": "01c452fd0b6b3caeb4c3b06f87893e52d8e95e32f691911c1644060e00dafa0e",
           "status": "locally-modified",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "workers-profiling": {
           "detail": "2 tracked/upstream files checked",
@@ -2114,7 +2116,7 @@
           },
           "sha": "fec05a080c90f019e1e93e5e1ca3416bb89362655dfc158458301f461cb29839",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         },
         "wrangler": {
           "detail": "2 tracked/upstream files checked",
@@ -2132,11 +2134,11 @@
           },
           "sha": "a39de5c69f50e88759736a6ec7ad07f402c15f7a58a3224bcf979dce42013b13",
           "status": "up-to-date",
-          "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+          "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+      "upstreamRevision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
     },
     "mattpocock/skills": {
       "error": null,
@@ -2144,236 +2146,236 @@
       "retry": false,
       "skills": {
         "ask-matt": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "claude-handoff": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "code-review": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "codebase-design": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "diagnosing-bugs": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "domain-modeling": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "git-guardrails-claude-code": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "grill-me": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "grill-with-docs": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "grilling": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "handoff": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "implement": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "implement-spec": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "improve-codebase-architecture": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "loop-me": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "migrate-to-shoehorn": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "pr": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "prototype": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "research": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "resolving-merge-conflicts": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream skill path skills/engineering/resolving-merge-conflicts/SKILL.md is not found at 255351f0a1d3; review required",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream skill path skills/engineering/resolving-merge-conflicts/SKILL.md is not found at 3744ea927a04; review required",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "retro": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "scaffold-exercises": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "setup-matt-pocock-skills": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "setup-pre-commit": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "setup-ts-deep-modules": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "tdd": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "teach": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "to-questionnaire": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "to-spec": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "to-tickets": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "triage": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "wait-what": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "wayfinder": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "wizard": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "writing-beats": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "writing-for-agents": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "writing-fragments": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         },
         "writing-shape": {
-          "detail": "no reviewed pin for mattpocock/skills; upstream is 255351f0a1d3 (moved from abeeaf95660b); pin required before automation can merge",
-          "movedFrom": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+          "detail": "no reviewed pin for mattpocock/skills; upstream is 3744ea927a04 (moved from 255351f0a1d3); pin required before automation can merge",
+          "movedFrom": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
           "status": "unpinned",
-          "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+          "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+      "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
     },
     "obra/superpowers": {
       "error": null,
@@ -2623,66 +2625,66 @@
         "remotion-best-practices": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-captions": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-create": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-docs": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-interactivity": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-maps": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-markup": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-multimedia": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-render": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-saas": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-studio": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         },
         "remotion-upgrade": {
           "detail": "source remotion-dev/skills is pinned at 7e541aa4d736 but redistribution rights are unclarified; bytes are never copied",
           "status": "license-blocked",
-          "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+          "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+      "upstreamRevision": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
     },
     "vercel-labs/agent-skills": {
       "error": null,
@@ -2708,7 +2710,7 @@
         }
       },
       "status": "needs-review",
-      "upstreamRevision": "281623211e5a315d8c60dc08bf5cd911c1d8fd46"
+      "upstreamRevision": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b"
     },
     "vipulgupta2048/gitshot": {
       "error": null,
@@ -2739,14 +2741,28 @@
       "missing-locally": 7,
       "needs-review": 3,
       "unpinned": 64,
-      "up-to-date": 14,
+      "up-to-date": 12,
+      "updated": 2,
       "upstream-path-not-found": 1
     },
     "needsReview": 100,
     "skills": 114,
     "sources": 11,
-    "writes": 0
+    "writes": 2
   },
   "version": 1,
-  "writes": []
+  "writes": [
+    {
+      "bytes": 2654,
+      "path": "i-have-adhd/agents/gemini.toml",
+      "sha": "e1a26c1b9f5772f8321f914407a0b1dfee47c20aa32fbb8c76e7b1d72a05f449",
+      "upstreamPath": "skills/i-have-adhd/agents/gemini.toml"
+    },
+    {
+      "bytes": 7600,
+      "path": "cf-cli/SKILL.md",
+      "sha": "1e408a78178af10be3b034e88e099f987b9d2f91d71bcde4640ed757d46a6e2a",
+      "upstreamPath": "skills/cf-cli/SKILL.md"
+    }
+  ]
 }

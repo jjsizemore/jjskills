@@ -8,7 +8,7 @@
     "JuliusBrussee/caveman": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "41d4d9afb04a62a4ced3285326998b44895493b1"
+      "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
     },
     "anthropics/skills": {
       "files": {},
@@ -18,11 +18,11 @@
     "ayghri/i-have-adhd": {
       "files": {
         "i-have-adhd/SKILL.md": "88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3",
-        "i-have-adhd/agents/gemini.toml": "5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62",
+        "i-have-adhd/agents/gemini.toml": "e1a26c1b9f5772f8321f914407a0b1dfee47c20aa32fbb8c76e7b1d72a05f449",
         "i-have-adhd/agents/openai.yaml": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f"
       },
       "pinnedRevision": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
-      "upstreamRevision": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825"
+      "upstreamRevision": "cac5dd3efd9edbc241056c5059e0d7cf6da89311"
     },
     "cloudflare/skills": {
       "files": {
@@ -64,7 +64,7 @@
         "basin/references/sql/configuration.md": "ca737cee6436e3dc74bcbd56e07a3c42a65e40e2e056848eb311046041e60405",
         "basin/references/sql/gotchas.md": "95f5732f84c1a3c76c5463bb52a793cd27350793050dd1946fff11dab63a64a9",
         "basin/references/sql/patterns.md": "50fd06e4f915b0b8900a385e818cd2e8d1b109fbb8f906b725095cf64aaba820",
-        "cf-cli/SKILL.md": "868b100095aefbaa83d8f08892044e2a6f2428760bdc12490517aab98c289bce",
+        "cf-cli/SKILL.md": "1e408a78178af10be3b034e88e099f987b9d2f91d71bcde4640ed757d46a6e2a",
         "cf-cli/references/skill-feedback.md": "3039115019cdac4608ab3a3cd136e549e76a32f8967d55e2742989e585d00857",
         "cloudflare-email-service/SKILL.md": "3f0448eb0f9f98e1762cb5e9bedb60531587ba003d8809b3e082f6dd82cb5912",
         "cloudflare-email-service/references/cli-and-mcp.md": "a7b4115514ca685fd664afaa54fe27240e87ce268b854beaf9aa26a16d41e65f",
@@ -259,7 +259,7 @@
     "mattpocock/skills": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+      "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
     },
     "obra/superpowers": {
       "files": {
@@ -318,6 +318,6 @@
       "upstreamRevision": "8c24a699677cd81f2aac6f4e261a43e50f370d60"
     }
   },
-  "updatedAt": "2026-11-30T09:17:29.039Z",
+  "updatedAt": "2026-12-07T09:17:01.673Z",
   "version": 2
 }
