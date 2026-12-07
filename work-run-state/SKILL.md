@@ -47,9 +47,9 @@ The separate bounded external-wait checkpoint in the portable contract applies
 only when eligible work is exhausted; it does not replace or reset this liveness
 interval. The loop snapshots the sealed maximum once and cannot unseal it.
 
-Record the canonical delivery target: future B is reviewed green merge plus
-applicable staging, explicit C is production, and explicit PR/merge/local-only
-targets and existing sealed targets remain unchanged.
+Record the canonical delivery target: future B is green merge (reviewed when a
+review trigger applies) plus applicable staging, explicit C is production, and
+explicit PR/merge/local-only targets and existing sealed targets remain unchanged.
 
 ## CLI
 
