@@ -3,12 +3,12 @@
     "DietrichGebert/ponytail": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      "upstreamRevision": "5cc61361772831d090f2f4c37129580d3be692ff"
     },
     "JuliusBrussee/caveman": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
+      "upstreamRevision": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
     },
     "anthropics/skills": {
       "files": {},
@@ -22,7 +22,7 @@
         "i-have-adhd/agents/openai.yaml": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f"
       },
       "pinnedRevision": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
-      "upstreamRevision": "cac5dd3efd9edbc241056c5059e0d7cf6da89311"
+      "upstreamRevision": "658a9d0ff51e087300d864d8fa3569426337f997"
     },
     "cloudflare/skills": {
       "files": {
@@ -259,7 +259,7 @@
     "mattpocock/skills": {
       "files": {},
       "pinnedRevision": null,
-      "upstreamRevision": "3744ea927a04433bce380acf70dcb4e7aa18c217"
+      "upstreamRevision": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
     },
     "obra/superpowers": {
       "files": {
@@ -318,6 +318,6 @@
       "upstreamRevision": "8c24a699677cd81f2aac6f4e261a43e50f370d60"
     }
   },
-  "updatedAt": "2026-12-07T09:17:01.673Z",
+  "updatedAt": "2026-12-14T09:20:08.438Z",
   "version": 2
 }
