@@ -98,6 +98,35 @@ Bypass only when intentional: `HK=0 git commit …` or `git commit --no-verify` 
 3. Stage **explicit paths** only — **never `git add -A`**.
 4. Commit on a branch; open a PR or merge as usual (hooks block secret-looking content).
 
+### Plugin skills across clients
+
+Keep local rules in the shared guide. Use the installed publisher plugin when
+available. For clients without that plugin, resolve just the requested name
+against the local marketplace or package manager. This reads one inventory and
+checks the requested path without starting another agent or running an installer.
+
+```sh
+python3 ~/.agents/skills/scripts/plugin_skill.py ask-matt
+```
+
+If a client needs a directory entry, link only the names it needs into its
+existing user skills folder. For example, for Pi run
+
+```sh
+python3 ~/.agents/skills/scripts/plugin_skill.py --link-to ~/.pi/agent/skills ask-matt
+```
+
+Existing files, unrelated links and project overrides are preserved. A missing
+publisher checkout produces the upstream URL. Restore the plugin through its
+manager, then repeat the lookup. When switching providers, verify the new
+source before replacing a link. Never commit versioned cache paths.
+
+The `pluginSources` section of `third-party-skills.json` lists publisher paths
+relative to the home directory. Only `sources` feeds the weekly snapshot
+updater. Keep local forks such as Turnstile credential handling and Sandbox
+routing in that group. Do not add a second copy of an installed plugin.
+Caveman compatibility mirrors point back to one package per skill.
+
 ### Third-party skill updates
 
 `third-party-skills.json` records upstream source claims and skill paths from

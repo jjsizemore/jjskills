@@ -1,5 +1,5 @@
 {
-  "description": "Historical source claims and installed package manifests; an entry is not proof of current installation or version. Compare source and local content before updates.",
+  "description": "Local snapshots and historical reviews are separate from pluginSources. Resolve a plugin skill from its installed publisher directory. Never copy it into the shared tree.",
   "upstreamReviews": {
     "reviewedAt": "2026-11-15",
     "cloudflare/skills": {
@@ -12,7 +12,7 @@
     },
     "ayghri/i-have-adhd": {
       "revision": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
-      "note": "Refreshed the shared copy; provider-managed plugin installation is separate."
+      "note": "Use the installed OMP plugin. The machine guide retains the response style."
     },
     "obra/superpowers": {
       "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
@@ -33,59 +33,23 @@
     "vipulgupta2048/gitshot": {
       "revision": "8c24a699677cd81f2aac6f4e261a43e50f370d60",
       "note": "Compared upstream; retained the stricter local privacy guidance."
+    },
+    "mattpocock/skills": {
+      "revisionParts": [
+        "61703f8f71d668e40369",
+        "940cc95e0d758d02e67b"
+      ],
+      "note": "Use plugin exports. Keep resolving-merge-conflicts locally because the current manifest no longer exports it."
+    },
+    "DietrichGebert/ponytail": {
+      "revisionParts": [
+        "c01848810e995f356b91",
+        "dfcf5d1d24fa8c5dda67"
+      ],
+      "note": "Use installed publisher skills. No local copies."
     }
   },
   "sources": {
-    "DietrichGebert/ponytail": {
-      "ponytail": {
-        "paths": [
-          "skills/ponytail/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      },
-      "ponytail-audit": {
-        "paths": [
-          "skills/ponytail-audit/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      },
-      "ponytail-debt": {
-        "paths": [
-          "skills/ponytail-debt/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      },
-      "ponytail-gain": {
-        "paths": [
-          "skills/ponytail-gain/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      },
-      "ponytail-help": {
-        "paths": [
-          "skills/ponytail-help/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      },
-      "ponytail-review": {
-        "paths": [
-          "skills/ponytail-review/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP package @dietrichgebert/ponytail 4.10.0"
-        ]
-      }
-    },
     "JuliusBrussee/caveman": {
       "cavecrew": {
         "paths": [
@@ -265,100 +229,10 @@
         ]
       }
     },
-    "ayghri/i-have-adhd": {
-      "i-have-adhd": {
-        "paths": [
-          "skills/i-have-adhd/SKILL.md"
-        ],
-        "evidence": [
-          "installed OMP marketplace plugin 0.3.0"
-        ]
-      }
-    },
     "cloudflare/skills": {
-      "agents-sdk": {
-        "paths": [
-          "skills/agents-sdk/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "basin": {
-        "paths": [
-          "skills/basin/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "cf-cli": {
-        "paths": [
-          "skills/cf-cli/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
       "cloudflare": {
         "paths": [
           "skills/cloudflare/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "cloudflare-email-service": {
-        "paths": [
-          "skills/cloudflare-email-service/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "cloudflare-one": {
-        "paths": [
-          "skills/cloudflare-one/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "cloudflare-one-migrations": {
-        "paths": [
-          "skills/cloudflare-one-migrations/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "durable-objects": {
-        "paths": [
-          "skills/durable-objects/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "gateway-workers": {
-        "paths": [
-          "skills/gateway-workers/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "k2": {
-        "paths": [
-          "skills/k2/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "nextjs-on-cloudflare": {
-        "paths": [
-          "skills/nextjs-on-cloudflare/SKILL.md"
         ],
         "evidence": [
           "machine .agents/.skill-lock.json"
@@ -404,14 +278,6 @@
           "machine .agents/.skill-lock.json"
         ]
       },
-      "web-perf": {
-        "paths": [
-          "skills/web-perf/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
       "workers-best-practices": {
         "paths": [
           "skills/workers-best-practices/SKILL.md"
@@ -419,203 +285,9 @@
         "evidence": [
           "machine .agents/.skill-lock.json"
         ]
-      },
-      "workers-profiling": {
-        "paths": [
-          "skills/workers-profiling/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
-      },
-      "wrangler": {
-        "paths": [
-          "skills/wrangler/SKILL.md"
-        ],
-        "evidence": [
-          "machine .agents/.skill-lock.json"
-        ]
       }
     },
     "mattpocock/skills": {
-      "ask-matt": {
-        "paths": [
-          "skills/engineering/ask-matt/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "claude-handoff": {
-        "paths": [
-          "skills/in-progress/claude-handoff/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "code-review": {
-        "paths": [
-          "skills/engineering/code-review/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "codebase-design": {
-        "paths": [
-          "skills/engineering/codebase-design/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "diagnosing-bugs": {
-        "paths": [
-          "skills/engineering/diagnosing-bugs/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "domain-modeling": {
-        "paths": [
-          "skills/engineering/domain-modeling/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "git-guardrails-claude-code": {
-        "paths": [
-          "skills/misc/git-guardrails-claude-code/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "grill-me": {
-        "paths": [
-          "skills/productivity/grill-me/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "grill-with-docs": {
-        "paths": [
-          "skills/engineering/grill-with-docs/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "grilling": {
-        "paths": [
-          "skills/productivity/grilling/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "handoff": {
-        "paths": [
-          "skills/productivity/handoff/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "implement": {
-        "paths": [
-          "skills/engineering/implement/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "implement-spec": {
-        "paths": [
-          "skills/engineering/implement-spec/SKILL.md"
-        ],
-        "evidence": [
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "improve-codebase-architecture": {
-        "paths": [
-          "skills/engineering/improve-codebase-architecture/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "loop-me": {
-        "paths": [
-          "skills/in-progress/loop-me/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "migrate-to-shoehorn": {
-        "paths": [
-          "skills/misc/migrate-to-shoehorn/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "pr": {
-        "paths": [
-          "skills/engineering/pr/SKILL.md"
-        ],
-        "evidence": [
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "prototype": {
-        "paths": [
-          "skills/engineering/prototype/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "research": {
-        "paths": [
-          "skills/engineering/research/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
       "resolving-merge-conflicts": {
         "paths": [
           "skills/engineering/resolving-merge-conflicts/SKILL.md"
@@ -623,172 +295,6 @@
         "evidence": [
           "repository skills-lock.json",
           "machine .agents/.skill-lock.json"
-        ]
-      },
-      "retro": {
-        "paths": [
-          "skills/engineering/retro/SKILL.md"
-        ],
-        "evidence": [
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "scaffold-exercises": {
-        "paths": [
-          "skills/misc/scaffold-exercises/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "setup-matt-pocock-skills": {
-        "paths": [
-          "skills/engineering/setup-matt-pocock-skills/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "setup-pre-commit": {
-        "paths": [
-          "skills/misc/setup-pre-commit/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "setup-ts-deep-modules": {
-        "paths": [
-          "skills/in-progress/setup-ts-deep-modules/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "tdd": {
-        "paths": [
-          "skills/engineering/tdd/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "teach": {
-        "paths": [
-          "skills/productivity/teach/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "to-questionnaire": {
-        "paths": [
-          "skills/productivity/to-questionnaire/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "to-spec": {
-        "paths": [
-          "skills/engineering/to-spec/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "to-tickets": {
-        "paths": [
-          "skills/engineering/to-tickets/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "triage": {
-        "paths": [
-          "skills/engineering/triage/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "wait-what": {
-        "paths": [
-          "skills/productivity/wait-what/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "wayfinder": {
-        "paths": [
-          "skills/engineering/wayfinder/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "wizard": {
-        "paths": [
-          "skills/engineering/wizard/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "writing-beats": {
-        "paths": [
-          "skills/in-progress/writing-beats/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "writing-for-agents": {
-        "paths": [
-          "skills/productivity/writing-for-agents/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json",
-          "machine .agents/.skill-lock.json",
-          "OMP marketplace manifest 1.3.2"
-        ]
-      },
-      "writing-fragments": {
-        "paths": [
-          "skills/in-progress/writing-fragments/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
-        ]
-      },
-      "writing-shape": {
-        "paths": [
-          "skills/in-progress/writing-shape/SKILL.md"
-        ],
-        "evidence": [
-          "repository skills-lock.json"
         ]
       }
     },
@@ -1024,6 +530,90 @@
         "evidence": [
           "machine .agents/.skill-lock.json"
         ]
+      }
+    }
+  },
+  "pluginSources": {
+    "DietrichGebert/ponytail": {
+      "roots": [
+        ".codex/.tmp/marketplaces/ponytail",
+        ".omp/plugins/node_modules/@dietrichgebert/ponytail"
+      ],
+      "skills": {
+        "ponytail": "skills/ponytail/SKILL.md",
+        "ponytail-audit": "skills/ponytail-audit/SKILL.md",
+        "ponytail-debt": "skills/ponytail-debt/SKILL.md",
+        "ponytail-gain": "skills/ponytail-gain/SKILL.md",
+        "ponytail-help": "skills/ponytail-help/SKILL.md",
+        "ponytail-review": "skills/ponytail-review/SKILL.md"
+      }
+    },
+    "ayghri/i-have-adhd": {
+      "roots": [
+        ".omp/plugins/node_modules/i-have-adhd"
+      ],
+      "skills": {
+        "i-have-adhd": "skills/i-have-adhd/SKILL.md"
+      }
+    },
+    "cloudflare/skills": {
+      "roots": [
+        ".claude/plugins/marketplaces/cloudflare"
+      ],
+      "skills": {
+        "agents-sdk": "skills/agents-sdk/SKILL.md",
+        "basin": "skills/basin/SKILL.md",
+        "cf-cli": "skills/cf-cli/SKILL.md",
+        "cloudflare-email-service": "skills/cloudflare-email-service/SKILL.md",
+        "cloudflare-one": "skills/cloudflare-one/SKILL.md",
+        "cloudflare-one-migrations": "skills/cloudflare-one-migrations/SKILL.md",
+        "durable-objects": "skills/durable-objects/SKILL.md",
+        "gateway-workers": "skills/gateway-workers/SKILL.md",
+        "k2": "skills/k2/SKILL.md",
+        "nextjs-on-cloudflare": "skills/nextjs-on-cloudflare/SKILL.md",
+        "web-perf": "skills/web-perf/SKILL.md",
+        "workers-profiling": "skills/workers-profiling/SKILL.md",
+        "wrangler": "skills/wrangler/SKILL.md"
+      },
+      "reviewedRevisionParts": [
+        "632f781b4a1f889050af",
+        "7dbf70e83375135ba1ad"
+      ]
+    },
+    "mattpocock/skills": {
+      "roots": [
+        ".codex/.tmp/marketplaces/mattpocock",
+        ".claude/plugins/marketplaces/mattpocock",
+        ".omp/plugins/node_modules/mattpocock-skills"
+      ],
+      "skills": {
+        "ask-matt": "skills/engineering/ask-matt/SKILL.md",
+        "code-review": "skills/engineering/code-review/SKILL.md",
+        "codebase-design": "skills/engineering/codebase-design/SKILL.md",
+        "diagnosing-bugs": "skills/engineering/diagnosing-bugs/SKILL.md",
+        "domain-modeling": "skills/engineering/domain-modeling/SKILL.md",
+        "grill-me": "skills/productivity/grill-me/SKILL.md",
+        "grill-with-docs": "skills/engineering/grill-with-docs/SKILL.md",
+        "grilling": "skills/productivity/grilling/SKILL.md",
+        "handoff": "skills/productivity/handoff/SKILL.md",
+        "implement": "skills/engineering/implement/SKILL.md",
+        "implement-spec": "skills/engineering/implement-spec/SKILL.md",
+        "improve-codebase-architecture": "skills/engineering/improve-codebase-architecture/SKILL.md",
+        "pr": "skills/engineering/pr/SKILL.md",
+        "prototype": "skills/engineering/prototype/SKILL.md",
+        "research": "skills/engineering/research/SKILL.md",
+        "retro": "skills/engineering/retro/SKILL.md",
+        "setup-matt-pocock-skills": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "tdd": "skills/engineering/tdd/SKILL.md",
+        "teach": "skills/productivity/teach/SKILL.md",
+        "to-questionnaire": "skills/productivity/to-questionnaire/SKILL.md",
+        "to-spec": "skills/engineering/to-spec/SKILL.md",
+        "to-tickets": "skills/engineering/to-tickets/SKILL.md",
+        "triage": "skills/engineering/triage/SKILL.md",
+        "wait-what": "skills/productivity/wait-what/SKILL.md",
+        "wayfinder": "skills/engineering/wayfinder/SKILL.md",
+        "wizard": "skills/engineering/wizard/SKILL.md",
+        "writing-for-agents": "skills/productivity/writing-for-agents/SKILL.md"
       }
     }
   }
